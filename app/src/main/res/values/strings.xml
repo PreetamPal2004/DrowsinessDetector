@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DrowsiGuard</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">DrowsiGuard</string>
+    <string name="onboarding_subtitle">Stay alert on the road. We\'ll monitor your eyes and alert you when drowsiness is detected.</string>
+    <string name="onboarding_email_hint">Enter email address</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_skip">Skip for now</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Detection -->
+    <string name="detection_title">Live Detection</string>
+    <string name="detection_stop">Stop Detection</string>
+    <string name="detection_live">LIVE</string>
+
+    <!-- States -->
+    <string name="state_alert">Alert</string>
+    <string name="state_drowsy">Drowsy</string>
+    <string name="state_yawning">Yawning</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_email_section">Email Configuration</string>
+    <string name="settings_threshold_section">Detection Thresholds</string>
+    <string name="settings_data_section">Data</string>
+    <string name="settings_save_email">Save Email Settings</string>
+    <string name="settings_reset_thresholds">Reset to Defaults</string>
+    <string name="settings_clear_history">Clear All History</string>
+
+    <!-- Notifications -->
+    <string name="notification_drowsy_title">⚠️ Drowsiness Detected!</string>
+    <string name="notification_drowsy_message">Driver appears drowsy. Please take a break!</string>
+    <string name="notification_yawn_title">⚠️ Yawning Detected!</string>
+    <string name="notification_yawn_message">Frequent yawning detected. Consider resting.</string>
+</resources>

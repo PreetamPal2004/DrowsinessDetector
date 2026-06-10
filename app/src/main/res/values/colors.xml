@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primary_blue">#2979FF</color>
+    <color name="primary_blue_dark">#1565C0</color>
+    <color name="primary_blue_light">#82B1FF</color>
+
+    <!-- Backgrounds -->
+    <color name="background_dark">#0D1117</color>
+    <color name="background_dark_alt">#161B22</color>
+    <color name="card_surface">#1C2128</color>
+    <color name="card_surface_light">#2D333B</color>
+    <color name="nav_background">#141922</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_tertiary">#6E7681</color>
+
+    <!-- Alert Colors -->
+    <color name="alert_red">#F44336</color>
+    <color name="alert_orange">#FF9800</color>
+    <color name="alert_green">#4CAF50</color>
+    <color name="alert_yellow">#FFC107</color>
+
+    <!-- State Colors -->
+    <color name="state_alert">#4CAF50</color>
+    <color name="state_drowsy">#F44336</color>
+    <color name="state_yawning">#FF9800</color>
+
+    <!-- Navigation -->
+    <color name="nav_selected">#2979FF</color>
+    <color name="nav_unselected">#6E7681</color>
+
+    <!-- Onboarding gradient -->
+    <color name="gradient_start">#0D1117</color>
+    <color name="gradient_end">#0A192F</color>
+</resources>

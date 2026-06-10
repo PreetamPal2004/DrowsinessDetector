@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+
+    <!-- Inner circle -->
+    <path
+        android:fillColor="#2979FF"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0" />
+
+    <!-- Shield icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28L38,34v10.15c0,8.42 5.68,16.27 13.33,18.18L54,63l2.67,-0.67C64.32,60.42 70,52.57 70,44.15V34L54,28zM54,45.5h12c-0.78,6.62 -4.97,12.32 -10,14.63V45.5H44V36.53l10,-3.53v12.5z" />
+</vector>
